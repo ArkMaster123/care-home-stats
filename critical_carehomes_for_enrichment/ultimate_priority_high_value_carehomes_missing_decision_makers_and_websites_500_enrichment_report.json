@@ -1,0 +1,25 @@
+{
+  "timestamp": "2025-08-07T22:41:03.500300",
+  "input_file": "critical_carehomes_for_enrichment/ultimate_priority_high_value_carehomes_missing_decision_makers_and_websites_500.csv",
+  "total_processed": 0,
+  "stages": {
+    "website_discovery": {
+      "processed": 3,
+      "found": 1,
+      "failed": 2,
+      "success_rate": 33.33
+    },
+    "leadership_extraction": {
+      "processed": 1,
+      "found": 1,
+      "failed": 0,
+      "success_rate": 100.0
+    },
+    "linkedin_discovery": {
+      "processed": 1,
+      "found": 0,
+      "failed": 1,
+      "success_rate": 0.0
+    }
+  }
+}

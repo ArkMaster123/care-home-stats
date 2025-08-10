@@ -1,0 +1,25 @@
+{
+  "timestamp": "2025-08-07T23:43:29.644116",
+  "input_file": "critical_carehomes_for_enrichment/high_value_targets_missing_decision_makers_and_websites_117.csv",
+  "total_processed": 0,
+  "stages": {
+    "website_discovery": {
+      "processed": 117,
+      "found": 81,
+      "failed": 36,
+      "success_rate": 69.23
+    },
+    "leadership_extraction": {
+      "processed": 81,
+      "found": 32,
+      "failed": 49,
+      "success_rate": 39.51
+    },
+    "linkedin_discovery": {
+      "processed": 64,
+      "found": 0,
+      "failed": 64,
+      "success_rate": 0.0
+    }
+  }
+}
